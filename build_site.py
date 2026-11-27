@@ -382,7 +382,7 @@ def render_index(d):
 
     <section class="intro">
       <div>
-        <h1 id="profile-name">{esc(profile.get('name') or 'Akash Priyadarshi')}</h1>
+        <h1 id="profile-name">Curated GitHub Starred Repos &mdash; {esc(profile.get('name') or 'Akash Priyadarshi')}</h1>
         <p class="intro-line">Every repository I have starred, {count:,} of them. {top_pct}% is AI and agent tooling, which says more about the last two years than about the list. Search it, filter it, or paste your project into the matcher.</p>
       </div>
       <span class="snapshot" id="sync-badge" title="Baked snapshot of the GitHub API">
