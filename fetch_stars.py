@@ -22,11 +22,12 @@ _http_cache = None
 
 class CachedResp:
     """Stand-in for requests.Response when a conditional GET returns 304."""
-    def __init__(self, body):
+    def __init__(self, body, links=None):
         self.status_code = 200
         self._body = body
         self.headers = {}
         self.text = ''
+        self.links = links or {}
     def json(self):
         return self._body
     def raise_for_status(self):
@@ -64,11 +65,15 @@ def safe_get(session, url, timeout=10, retries=3, headers=None):
             resp = session.get(url, timeout=timeout, headers=extra or None)
             if resp.status_code == 304 and entry:
                 print('  304 Not Modified (served from .http-cache.json)')
-                return CachedResp(entry['body'])
+                return CachedResp(entry['body'], entry.get('links'))
             etag = resp.headers.get('ETag')
             if etag and resp.status_code == 200:
                 try:
-                    cache[url] = {'etag': etag, 'body': resp.json()}
+                    cache[url] = {
+                        'etag': etag,
+                        'body': resp.json(),
+                        'links': resp.links or {},
+                    }
                 except Exception:
                     pass
             remaining = resp.headers.get('X-RateLimit-Remaining')

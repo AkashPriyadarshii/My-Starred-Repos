@@ -1,5 +1,7 @@
 name: Sync stars
 on:
+  schedule:
+    - cron: '0 0 * * 0' # Weekly on Sunday at 00:00 UTC (05:30 IST)
   workflow_dispatch:
 
 permissions:
@@ -21,13 +23,17 @@ jobs:
           restore-keys: http-cache-
       # Incremental cutoff sync with count-drift repair; refreshes star counts
       # on known repos via ETag cache misses, so metadata stays honest.
-      - run: |
+      - env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
           python fetch_stars.py --incremental
           python build_site.py
-      - name: Commit if changed
+      - name: Commit and push if changed
         run: |
           git config user.name "AkashPriyadarshii"
           git config user.email "272530059+AkashPriyadarshii@users.noreply.github.com"
           git add repos_output.json index.html llms.txt llms-full.txt sitemap.xml
-          git diff --cached --quiet || git commit -m "chore(data): sync starred repos and rebuild the snapshot"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): sync starred repos and rebuild the snapshot"
+            git push
+          fi
