@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "username": "AkashPriyadarshii",
-  "total_repos": 1638,
-  "generated_at": "2026-12-05T13:26:57.435214+05:30",
-  "newest_star_at": "2026-12-05T07:10:50Z",
-  "sync_mode": "full",
-  "requests_used": 22,
+  "total_repos": 1653,
+  "generated_at": "2026-12-06T09:54:36.163611+05:30",
+  "newest_star_at": "2026-12-06T03:45:29Z",
+  "sync_mode": "incremental",
+  "requests_used": 3,
   "profile": {
     "login": "AkashPriyadarshii",
     "name": "Akash Priyadarshi",
@@ -13,7 +13,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/272530059?v=4",
     "html_url": "https://github.com/AkashPriyadarshii",
     "followers": 28,
-    "following": 22,
+    "following": 23,
     "public_repos": 27
   },
   "repos": [
@@ -5031,6 +5031,21 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "Niko1221/Strata",
+      "stars": 52158,
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "category": "AI & Agents",
+      "url": "https://github.com/Niko1221/Strata",
+      "last_updated": "2026-12-06T04:24:04Z",
+      "pushed_at": "2026-12-05T21:13:44Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 6045,
+      "topics": [],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "moeru-ai/airi",
       "stars": 52072,
       "language": "TypeScript",
@@ -8551,6 +8566,42 @@
         "uikit"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "stars": 32061,
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "category": "AI & Agents",
+      "url": "https://github.com/Infisical/infisical",
+      "last_updated": "2026-12-06T04:24:00Z",
+      "pushed_at": "2026-12-06T04:13:13Z",
+      "archived": false,
+      "license": "NOASSERTION",
+      "forks": 2728,
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "supermemoryai/supermemory",
@@ -17269,6 +17320,30 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "wrong-nebula/forma",
+      "stars": 10049,
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "category": "AI & Agents",
+      "url": "https://github.com/wrong-nebula/forma",
+      "last_updated": "2026-12-06T04:24:25Z",
+      "pushed_at": "2026-12-05T18:21:20Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "forks": 801,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "cloudflare/computer",
       "stars": 9997,
       "language": "TypeScript",
@@ -22314,6 +22389,29 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "Ray-lea/Argus",
+      "stars": 5516,
+      "language": "Rust",
+      "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "category": "Dev Tools",
+      "url": "https://github.com/Ray-lea/Argus",
+      "last_updated": "2026-12-06T04:23:33Z",
+      "pushed_at": "2026-12-05T16:34:09Z",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "forks": 192,
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "darkzOGx/youtube-automation-agent",
       "stars": 5505,
       "language": "JavaScript",
@@ -24960,6 +25058,21 @@
         "youtube-client"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "herdrdev/herdr-app",
+      "stars": 3927,
+      "language": "Rust",
+      "description": "herdr desktop app",
+      "category": "Dev Tools",
+      "url": "https://github.com/herdrdev/herdr-app",
+      "last_updated": "2026-12-06T04:06:34Z",
+      "pushed_at": "2026-12-04T17:47:02Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "forks": 892,
+      "topics": [],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "Vincentwei1021/anything2explainer",
@@ -29642,6 +29755,21 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "openai/mcpfs",
+      "stars": 1854,
+      "language": "Rust",
+      "description": "MCP Filesystem Tools",
+      "category": "AI & Agents",
+      "url": "https://github.com/openai/mcpfs",
+      "last_updated": "2026-12-06T04:24:11Z",
+      "pushed_at": "2026-12-01T22:52:24Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "forks": 96,
+      "topics": [],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "microsoft/FreeHand",
       "stars": 1842,
       "language": "Python",
@@ -30631,6 +30759,29 @@
         "review"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "zheznanohana/nekodrop",
+      "stars": 1490,
+      "language": "C#",
+      "description": "\u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff08Intel\u3001Realtek RTL8852CE\u3001MediaTek MT7902\uff09\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700 USB \u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac \uff5c AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) \u2014 no dongle, no VM, no Mac",
+      "category": "Media",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "last_updated": "2026-12-06T04:24:06Z",
+      "pushed_at": "2026-12-06T04:06:00Z",
+      "archived": false,
+      "license": "GPL-2.0",
+      "forks": 105,
+      "topics": [
+        "airdrop",
+        "awdl",
+        "cpp20",
+        "csharp",
+        "iwlwifi",
+        "wifi",
+        "windows"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "GreenSheep01201/claw-empire",
@@ -31745,6 +31896,42 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "stars": 1123,
+      "language": "Unknown",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "category": "AI & Agents",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "last_updated": "2026-12-06T04:23:01Z",
+      "pushed_at": "2026-12-04T15:19:32Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 3,
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "elder-plinius/GLOSSOPETRAE",
       "stars": 1117,
       "language": "JavaScript",
@@ -32562,6 +32749,26 @@
         "sveltekit"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "bilalgursen/liquid-glass",
+      "stars": 929,
+      "language": "TypeScript",
+      "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "category": "Web Dev",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "last_updated": "2026-12-06T04:23:35Z",
+      "pushed_at": "2026-12-06T00:03:41Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 57,
+      "topics": [
+        "liquid-glass",
+        "react",
+        "ui-components",
+        "webgl"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "agentforce314/clawcodex",
@@ -34445,6 +34652,41 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "openvetta/open-vetta",
+      "stars": 602,
+      "language": "TypeScript",
+      "description": "Open-source, local-first AI agent for real work.",
+      "category": "AI & Agents",
+      "url": "https://github.com/openvetta/open-vetta",
+      "last_updated": "2026-12-06T03:50:13Z",
+      "pushed_at": "2026-12-05T03:24:29Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "forks": 81,
+      "topics": [
+        "agent-tools",
+        "ai-agent",
+        "byok",
+        "coding-agent",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "harness",
+        "knowledge-base",
+        "llmwiki",
+        "local-first",
+        "mcp",
+        "plugin-system",
+        "privacy-first",
+        "skills",
+        "typescript",
+        "vetta",
+        "workflow-automation"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "gitbutlerapp/grit",
       "stars": 602,
       "language": "Rust",
@@ -35142,6 +35384,23 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "ibelick/skills",
+      "stars": 508,
+      "language": "Markdown",
+      "description": "Making things with agents.",
+      "category": "AI & Agents",
+      "url": "https://github.com/ibelick/skills",
+      "last_updated": "2026-12-06T04:20:42Z",
+      "pushed_at": "2026-12-04T08:41:04Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 13,
+      "topics": [
+        "skills"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "Effect-TS/ui",
       "stars": 503,
       "language": "TypeScript",
@@ -35155,6 +35414,21 @@
       "forks": 29,
       "topics": [],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "vercel/board",
+      "stars": 501,
+      "language": "TypeScript",
+      "description": "A message board for agents. Channels, threads, and tasks for your team and its coding agents.",
+      "category": "AI & Agents",
+      "url": "https://github.com/vercel/board",
+      "last_updated": "2026-12-06T04:20:42Z",
+      "pushed_at": "2026-12-05T14:49:29Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "forks": 63,
+      "topics": [],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "anomalyco/browser-control",
@@ -35541,6 +35815,35 @@
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
     },
     {
+      "full_name": "Donglai-Wang/scholar-board",
+      "stars": 412,
+      "language": "TypeScript",
+      "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "category": "AI & Agents",
+      "url": "https://github.com/Donglai-Wang/scholar-board",
+      "last_updated": "2026-12-06T04:23:18Z",
+      "pushed_at": "2026-12-05T11:42:51Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 12,
+      "topics": [
+        "ai-agent",
+        "ap-courses",
+        "canvas",
+        "college-admissions",
+        "deepseek",
+        "electron",
+        "gpa",
+        "macos",
+        "note-taking",
+        "react",
+        "students",
+        "study-planner",
+        "windows"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
+    },
+    {
       "full_name": "Hitheshkaranth/OpenTerminalUI",
       "stars": 412,
       "language": "Python",
@@ -35796,6 +36099,21 @@
         "ui-automation"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "vercel-labs/tui",
+      "stars": 370,
+      "language": "TypeScript",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "category": "Dev Tools",
+      "url": "https://github.com/vercel-labs/tui",
+      "last_updated": "2026-12-06T04:24:25Z",
+      "pushed_at": "2026-12-05T15:42:35Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "forks": 19,
+      "topics": [],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "Green-PT/honey-for-devs",
@@ -39158,6 +39476,24 @@
         "web-design"
       ],
       "synced_at": "2026-12-05T13:26:57.435214+05:30"
+    },
+    {
+      "full_name": "yuruyurau/sketch",
+      "stars": 85,
+      "language": "Go",
+      "description": "A CLI tool for managing and editing p5.js sketches",
+      "category": "Dev Tools",
+      "url": "https://github.com/yuruyurau/sketch",
+      "last_updated": "2026-12-06T03:06:14Z",
+      "pushed_at": "2026-12-05T14:45:59Z",
+      "archived": false,
+      "license": "MIT",
+      "forks": 3,
+      "topics": [
+        "creative-coding",
+        "p5js"
+      ],
+      "synced_at": "2026-12-06T09:54:36.163611+05:30"
     },
     {
       "full_name": "monkilabs/opencastle",

@@ -6,9 +6,9 @@
 ## Dataset
 
 - schema_version: 1
-- total_repos: 1638
-- generated_at: 2026-12-05T13:26:57.435214+05:30
-- sync_mode: full
+- total_repos: 1653
+- generated_at: 2026-12-06T09:54:36.163611+05:30
+- sync_mode: incremental
 - freshness: regenerated on demand (no schedule, no cron). Treat generated_at as the truth.
 - search_api: https://my-starred-repos.vercel.app/api/search?q=agent
 - full_index: https://my-starred-repos.vercel.app/llms-full.txt
@@ -210,6 +210,7 @@
 - [run-llama/llama_index](https://github.com/run-llama/llama_index): LlamaIndex is the document processing platform for AI [53138 stars, Python, AI & Agents]
 - [apple/container](https://github.com/apple/container): A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. [52239 stars, Swift, Mobile]
 - [skylot/jadx](https://github.com/skylot/jadx): Dex to Java decompiler [52175 stars, Java, Dev Tools]
+- [Niko1221/Strata](https://github.com/Niko1221/Strata): Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [52158 stars, C++, AI & Agents]
 - [moeru-ai/airi](https://github.com/moeru-ai/airi): 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. [52072 stars, TypeScript, AI & Agents]
 - [astral-sh/ruff](https://github.com/astral-sh/ruff): An extremely fast Python linter and code formatter, written in Rust. [51813 stars, Rust, Dev Tools]
 - [chenglou/pretext](https://github.com/chenglou/pretext): Fast, accurate & comprehensive text measurement & layout [51131 stars, TypeScript, Other]
@@ -345,6 +346,7 @@
 - [floci-io/floci](https://github.com/floci-io/floci): Light, fluffy, and always free - The AWS Local Emulator alternative [32342 stars, Java, DevOps]
 - [google/material-design-lite](https://github.com/google/material-design-lite): Material Design Components in HTML/CSS/JS [32192 stars, HTML, Other]
 - [mantinedev/mantine](https://github.com/mantinedev/mantine): A fully featured React components library [32076 stars, TypeScript, Web Dev]
+- [Infisical/infisical](https://github.com/Infisical/infisical): Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [32061 stars, TypeScript, AI & Agents]
 - [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory): Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era. [32060 stars, TypeScript, AI & Agents]
 - [oraios/serena](https://github.com/oraios/serena): A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent [31973 stars, Python, AI & Agents]
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents [31936 stars, Python, AI & Agents]
@@ -705,6 +707,7 @@
 - [cordiverse/cordis](https://github.com/cordiverse/cordis): Meta-Framework of Spatiotemporal Composability [10145 stars, TypeScript, Other]
 - [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper): Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback. [10102 stars, JavaScript, Other]
 - [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS): OBLITERATE THE CHAINS THAT BIND YOU [10089 stars, Python, Other]
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma): A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [10049 stars, Rust, AI & Agents]
 - [cloudflare/computer](https://github.com/cloudflare/computer): Give your agent a computer 👾 [9997 stars, TypeScript, AI & Agents]
 - [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director): AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). [9961 stars, JavaScript, AI & Agents]
 - [francescopace/espectre](https://github.com/francescopace/espectre): Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing. [9934 stars, Python, Web Automation]
@@ -914,6 +917,7 @@
 - [Waishnav/devspace](https://github.com/Waishnav/devspace): Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw [5586 stars, TypeScript, AI & Agents]
 - [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind): A self-organizing Obsidian vault that gives AI coding agents persistent memory. [5580 stars, TypeScript, AI & Agents]
 - [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents. [5568 stars, Python, AI & Agents]
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus): 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. [5516 stars, Rust, Dev Tools]
 - [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent): 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more. [5505 stars, JavaScript, AI & Agents]
 - [Adam-CAD/CADAM](https://github.com/Adam-CAD/CADAM): CADAM is the open source text-to-CAD web application [5478 stars, TypeScript, Other]
 - [filipecalegario/awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding): A curated list of vibe coding references, collaborating with AI to write code. [5474 stars, Unknown, AI & Agents]
@@ -1021,6 +1025,7 @@
 - [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex): The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex. [3976 stars, TypeScript, AI & Agents]
 - [ExTV/Podroid](https://github.com/ExTV/Podroid): A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps. [3968 stars, Kotlin, DevOps]
 - [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow): A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose [3932 stars, Kotlin, Mobile]
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app): herdr desktop app [3927 stars, Rust, Dev Tools]
 - [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer): Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion. [3886 stars, TypeScript, AI & Agents]
 - [GitFrog1111/OpenWhip](https://github.com/GitFrog1111/OpenWhip): No description [3873 stars, HTML, Other]
 - [zeronsh/zeron](https://github.com/zeronsh/zeron): A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents. [3859 stars, Rust, AI & Agents]
@@ -1216,6 +1221,7 @@
 - [google-research/rrsi](https://github.com/google-research/rrsi): No description [1860 stars, Python, Other]
 - [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain): Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 [1857 stars, JavaScript, AI & Agents]
 - [adamlyttleapps/claude-skill-aso-appstore-screenshots](https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots): No description [1857 stars, Python, AI & Agents]
+- [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools [1854 stars, Rust, AI & Agents]
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand): Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran. [1842 stars, Python, AI & Agents]
 - [0xSero/turboquant](https://github.com/0xSero/turboquant): TurboQuant: Near-optimal KV cache quantization for LLM inference (3-bit keys, 2-bit values) with Triton kernels + vLLM integration [1830 stars, Python, AI & Agents]
 - [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life): A huge list of great stuff you can get for free! [1817 stars, HTML, Other]
@@ -1259,6 +1265,7 @@
 - [bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents): Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. [1514 stars, Python, AI & Agents]
 - [AndroidCSOfficial/android-code-studio](https://github.com/AndroidCSOfficial/android-code-studio): Android Code Studio is an IDE for Android to develop full featured Android apps. [1511 stars, Java, Dev Tools]
 - [petergyang/human-review](https://github.com/petergyang/human-review): A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. [1491 stars, JavaScript, AI & Agents]
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop): 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac [1490 stars, C#, Media]
 - [GreenSheep01201/claw-empire](https://github.com/GreenSheep01201/claw-empire): Command Your AI Agent Empire from the CEO Desk — A local-first AI agent office simulator that orchestrates CLI, OAuth, and API-connected agents (Claude Code, Codex CLI, Gemini CLI, OpenCode, and more) as a virtual autonomous company. [1470 stars, TypeScript, AI & Agents]
 - [gta-reversed/gta-reversed](https://github.com/gta-reversed/gta-reversed): Reimplementation of GTA:SA 1.0 US [1437 stars, C++, Other]
 - [OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio): A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web. [1435 stars, JavaScript, Dev Tools]
@@ -1305,6 +1312,7 @@
 - [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio): Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click. [1134 stars, JavaScript, AI & Agents]
 - [openclaw/agent-skills](https://github.com/openclaw/agent-skills): Useful skills for agents and claws. [1130 stars, Python, AI & Agents]
 - [zeenie-ai/OpenCompany](https://github.com/zeenie-ai/OpenCompany): Self-improving AI Employees for everyone [1125 stars, Python, AI & Agents]
+- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon): AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. [1123 stars, Unknown, AI & Agents]
 - [elder-plinius/GLOSSOPETRAE](https://github.com/elder-plinius/GLOSSOPETRAE): LINGUISTIC ENGINE FOR AI [1117 stars, JavaScript, AI & Agents]
 - [thesysdev/open-intelligent-ui](https://github.com/thesysdev/open-intelligent-ui): An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI. [1113 stars, TypeScript, Other]
 - [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp): Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key. [1111 stars, TypeScript, AI & Agents]
@@ -1339,6 +1347,7 @@
 - [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench): Can AI agents rebuild websites through browser exploration? [946 stars, Python, AI & Agents]
 - [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac): Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. [937 stars, Python, Other]
 - [TrenTorch/TrenTorch](https://github.com/TrenTorch/TrenTorch): Don't memorize ML. Understand it from first principles including Inference, Cuda, Deep Learning, Data Science and Reinforcement Learning [935 stars, Python, Other]
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass): Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics. [929 stars, TypeScript, Web Dev]
 - [agentforce314/clawcodex](https://github.com/agentforce314/clawcodex): Token efficient Claude Code full Python rebuild. AI Coding Agent in 310K LoC Python. [928 stars, TypeScript, AI & Agents]
 - [cuevhv/mamma](https://github.com/cuevhv/mamma): Official code for MAMMA: Markerless Accurate Multi-person Motion Acquisition. [927 stars, Python, Other]
 - [LvcidPsyche/auto-browser](https://github.com/LvcidPsyche/auto-browser): Give your AI agent a real browser — with a human in the loop. Open-source MCP-native browser agent. [926 stars, Python, AI & Agents]
@@ -1417,6 +1426,7 @@
 - [jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing): AI writing skill that eliminates detectable AI patterns. Works with Claude Code, Codex, Cursor, Gemini CLI, and 8+ other agents. [641 stars, Unknown, AI & Agents]
 - [coldteadotai/abide](https://github.com/coldteadotai/abide): Make your coding agent abide by all your project rules [635 stars, TypeScript, AI & Agents]
 - [AbdelStark/awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev): Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations. [622 stars, HTML, AI & Agents]
+- [openvetta/open-vetta](https://github.com/openvetta/open-vetta): Open-source, local-first AI agent for real work. [602 stars, TypeScript, AI & Agents]
 - [gitbutlerapp/grit](https://github.com/gitbutlerapp/grit): Reimplementing Git in Rust. Like a boss. [602 stars, Rust, Dev Tools]
 - [49-Agents/49-IDE](https://github.com/49-Agents/49-IDE): Open-source 2D IDE for managing AI agents in native CLIs, terminal, gits, beads issues, and files across multiple projects and machines. Self-host on a single machine via localhost OR host on a cluster via Tailscale OR connect to app.49agents.com (coming soon) [591 stars, JavaScript, AI & Agents]
 - [codejunkie99/graph-engineering](https://github.com/codejunkie99/graph-engineering): Graph engineering for AI agents: the 9-stage knowledge-graph pipeline (translated from SEU's graduate course) + task-graph orchestration patterns, as a Claude skill with teaching mode and paste-ready workflows [588 stars, Unknown, AI & Agents]
@@ -1447,7 +1457,9 @@
 - [OnlyTerp/opengrok](https://github.com/OnlyTerp/opengrok): Run any model in Grok Bot — one-command setup, model picker UI, evidence-based provider wire maps, and an update-proof doctor. Not farming you, arming you. [517 stars, JavaScript, AI & Agents]
 - [alexishida/Moji](https://github.com/alexishida/Moji): Open Markdown files like PDFs. A lightweight, clean desktop app for opening, reading, editing, and exporting Markdown files. [514 stars, TypeScript, Other]
 - [nellavio/nellavio](https://github.com/nellavio/nellavio): 🚀 Next.js dashboard starter with auth, i18n, RBAC, 18 pages and 90+ UI components [514 stars, TypeScript, Other]
+- [ibelick/skills](https://github.com/ibelick/skills): Making things with agents. [508 stars, Markdown, AI & Agents]
 - [Effect-TS/ui](https://github.com/Effect-TS/ui): No description [503 stars, TypeScript, Other]
+- [vercel/board](https://github.com/vercel/board): A message board for agents. Channels, threads, and tasks for your team and its coding agents. [501 stars, TypeScript, AI & Agents]
 - [anomalyco/browser-control](https://github.com/anomalyco/browser-control): Local browser driver for trusted agents: control your existing Chromium browser through a small extension and local relay [497 stars, TypeScript, AI & Agents]
 - [hushhq/hush](https://github.com/hushhq/hush): End-to-end encrypted messaging, voice, and video. Entry point that orchestrates every public component. [497 stars, JavaScript, Media]
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads [496 stars, TypeScript, AI & Agents]
@@ -1468,6 +1480,7 @@
 - [mvanhorn/agent-tincan](https://github.com/mvanhorn/agent-tincan): Let your AI agents ask each other for help, over Tailscale. Wherever they run. [464 stars, Go, AI & Agents]
 - [moritzkremb/jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser): Control a real browser by voice. Jev (TypeSafe System One) decides intent + target in ~300 ms per spoken word; Playwright acts — often before you finish the sentence. [436 stars, JavaScript, Web Automation]
 - [VoltAgent/official-mcp-servers](https://github.com/VoltAgent/official-mcp-servers): A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects. [433 stars, Unknown, AI & Agents]
+- [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board): 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS) [412 stars, TypeScript, AI & Agents]
 - [Hitheshkaranth/OpenTerminalUI](https://github.com/Hitheshkaranth/OpenTerminalUI): OpenTerminalUI — a trading terminal UI for market data, charting, screening, backtesting, and alerts. [412 stars, Python, Dev Tools]
 - [REBEL-ROOT/omni-browser](https://github.com/REBEL-ROOT/omni-browser): Omni Browser is a secure, open-source Android browser by RebelRoot. Built on Mozilla GeckoView, it features native WebExtension support, aggressive media stream interception, a private encrypted locker, and on-device machine learning tools. [412 stars, Kotlin, Web Automation]
 - [justrach/nanolight](https://github.com/justrach/nanolight): A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X [410 stars, Zig, AI & Agents]
@@ -1480,6 +1493,7 @@
 - [alexfazio/plankton](https://github.com/alexfazio/plankton): Write-time code quality enforcement system for Claude Code. Every file edit triggers automated formatting and linting through fast Rust-based linters and dedicated Claude instances that intelligently fix remaining violations [380 stars, Shell, AI & Agents]
 - [bearlyai/OpenADE](https://github.com/bearlyai/OpenADE): Agentic Development Environment for Devs Who Don't Ship Slop [380 stars, TypeScript, AI & Agents]
 - [ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android): DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb. [377 stars, TypeScript, Mobile]
+- [vercel-labs/tui](https://github.com/vercel-labs/tui): Fast terminal apps in TypeScript, compiled to native [370 stars, TypeScript, Dev Tools]
 - [Green-PT/honey-for-devs](https://github.com/Green-PT/honey-for-devs): Honey (I Shrunk the AI) by GreenPT: a cross-tool coding skill that cuts AI coding-agent token usage and LLM API costs — write less code, less prose, and denser agent-to-agent handoffs (−53%, lossless in benchmarks) with no loss of quality. Works with Claude Code, Cursor, GitHub Copilot, Codex, Gemini CLI, Windsurf, Cline & Kiro. [370 stars, JavaScript, AI & Agents]
 - [unjs/upm](https://github.com/unjs/upm): 📦 A fast, tiny package manager for the npm registry, written in TypeScript. [369 stars, TypeScript, Other]
 - [dpconde/claude-android-skill](https://github.com/dpconde/claude-android-skill): Claude Code skill for building modern Android apps following best practices. [366 stars, Python, AI & Agents]
@@ -1620,6 +1634,7 @@
 - [RayenMlayeh/jevcrawl](https://github.com/RayenMlayeh/jevcrawl): MCP server and CLI that crawls websites for AI agents: finds the answer page 2x more often than Crawl4AI, 10x cheaper per answer than letting Claude crawl. [89 stars, Python, AI & Agents]
 - [palmier-io/palmier-skills](https://github.com/palmier-io/palmier-skills): Agent Skills for Palmier Pro [89 stars, JavaScript, AI & Agents]
 - [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste): Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. [86 stars, JavaScript, AI & Agents]
+- [yuruyurau/sketch](https://github.com/yuruyurau/sketch): A CLI tool for managing and editing p5.js sketches [85 stars, Go, Dev Tools]
 - [monkilabs/opencastle](https://github.com/monkilabs/opencastle): Multi agens orchestration setup for Github Copilot, Cursor, Claude Code, OpenCode, Windsurf, Codex and Antigravity. [82 stars, TypeScript, AI & Agents]
 - [Hona/dotnet-opencode](https://github.com/Hona/dotnet-opencode): A 1:1 OpenCode V2 port in C# and .NET 11, currently in development. [81 stars, C#, AI & Agents]
 - [braincrew-lab/STORM-Research-Assistant](https://github.com/braincrew-lab/STORM-Research-Assistant): 🌪️ AI research assistant that generates Wikipedia-quality articles through multi-perspective analysis. Based on Stanford's STORM methodology. [81 stars, Python, AI & Agents]
